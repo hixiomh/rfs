@@ -76,7 +76,7 @@
     "stylelint": "^13.13.1",
     "stylelint-config-standard": "^22.0.0",
     "stylus": "^0.54.8",
-    "xo": "^0.44.0"
+    "xo": "^1.2.1"
   },
   "mocha": {
     "check-leaks": true,
